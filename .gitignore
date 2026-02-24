@@ -1,0 +1,39 @@
+/.env
+/.env.local
+/.env.*.local
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies / build
+/vendor/
+/node_modules/
+/dist/
+/build/
+
+# Logs / runtime
+/storage/logs/*
+!/storage/logs/.gitkeep
+*.log
+*.tmp
+*.cache
+
+# Uploads / generated documents (keep folders, ignore contents)
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/documents/*
+!/storage/documents/.gitkeep
+/storage/tmp/*
+!/storage/tmp/.gitkeep
+
+# Local backups
+*.sql.gz
+*.zip
+*.bak
+
+# Test coverage
+/coverage/
+.phpunit.result.cache

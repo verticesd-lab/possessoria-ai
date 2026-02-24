@@ -1,0 +1,15 @@
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Bloqueia arquivos ocultos (exceto .well-known se um dia usar SSL)
+  RewriteRule (^|/)\.(?!well-known) - [F]
+
+  # (Opcional futuro) Rotas limpas podem entrar aqui depois
+</IfModule>
+
+<FilesMatch "\.(env|ini|log|sql|sh|bak)$">
+  Require all denied
+</FilesMatch>
